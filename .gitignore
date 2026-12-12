@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+datasets/
+experiments/
+results/
+weights/
+wandb/
+*.pth
+*.npz
+.ipynb_checkpoints/
